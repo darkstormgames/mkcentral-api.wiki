@@ -1,10 +1,7 @@
 ## Constructor
 ```js
-new Player(playerData);
+new Player(playerData: string | any);
 ```
-|&nbsp; &nbsp; Parameter &nbsp; &nbsp;|&nbsp; &nbsp; Types &nbsp; &nbsp;|&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Description &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|
-|:---:|:---:|:---:|
-|playerData|string \| any|Data fetched from the API in either string or JSON-parsed format|
 
 ## Properties
 
