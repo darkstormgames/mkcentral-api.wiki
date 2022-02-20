@@ -8,3 +8,4 @@
   * [Options (namespace)](https://github.com/darkstormgames/mkcentral-api/wiki/Players.Options#Namespace)
     * [Category](https://github.com/darkstormgames/mkcentral-api/wiki/Players.Options.Category)
     * [Country](https://github.com/darkstormgames/mkcentral-api/wiki/Players.Options.Country)
+    * [Order](https://github.com/darkstormgames/mkcentral-api/wiki/Players.Options.Order)
