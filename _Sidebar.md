@@ -4,3 +4,5 @@
   * [CurrentTeam (class)](https://github.com/darkstormgames/mkcentral-api/wiki/Player.CurrentTeam)
 * [Players (class)](https://github.com/darkstormgames/mkcentral-api/wiki/Players#Class)
 * [Players (namespace)](https://github.com/darkstormgames/mkcentral-api/wiki/Players#Namespace)
+  * [Options (class)](https://github.com/darkstormgames/mkcentral-api/wiki/Players.Options#Class)
+  * [Options (namespace)](https://github.com/darkstormgames/mkcentral-api/wiki/Players.Options#Namespace)
