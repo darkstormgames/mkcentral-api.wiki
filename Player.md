@@ -1,3 +1,4 @@
+# Class
 ## Constructor
 ```js
 new Player(playerData: string | any);
@@ -156,3 +157,8 @@ Returns: `Promise<void>`
 ### static Get(playerId: number)
 Returns: <code>Promise<<a href="https://github.com/darkstormgames/mkcentral-api/wiki/Player">Player</a>></code>
 
+# Namespace
+
+## Classes
+
+### [CurrentTeam](https://github.com/darkstormgames/mkcentral-api/wiki/Player.CurrentTeam)
