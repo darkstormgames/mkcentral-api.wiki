@@ -1,4 +1,3 @@
-# CurrentTeam
 in namespace `Player`
 
 ## Constructor
