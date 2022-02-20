@@ -23,11 +23,11 @@ Type: `string`
 
 ### CurrentTeam?
 
-Type: `Player.CurrentTeam`
+Type: <code><a href="https://github.com/darkstormgames/mkcentral-api/wiki/Player.CurrentTeam">Player.CurrentTeam</a></code>
 
 ### CurrentTeams?
 
-Type: `Array<Player.CurrentTeam>`
+Type: <code>Array<<a href="https://github.com/darkstormgames/mkcentral-api/wiki/Player.CurrentTeam">Player.CurrentTeam</a>></code>
 
 ### DiscordPrivacy?
 
