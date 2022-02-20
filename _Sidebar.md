@@ -9,3 +9,5 @@
     * [Category](https://github.com/darkstormgames/mkcentral-api/wiki/Players.Options.Category)
     * [Country](https://github.com/darkstormgames/mkcentral-api/wiki/Players.Options.Country)
     * [Order](https://github.com/darkstormgames/mkcentral-api/wiki/Players.Options.Order)
+* [Team (class)](https://github.com/darkstormgames/mkcentral-api/wiki/Team#Class)
+* [Team (namespace)](https://github.com/darkstormgames/mkcentral-api/wiki/Team#Namespace)
