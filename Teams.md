@@ -1,3 +1,4 @@
+# Class
 extends <code>Array<<a href="https://github.com/darkstormgames/mkcentral-api/wiki/Team">Team</a>></code>
 
 ## Constructor
