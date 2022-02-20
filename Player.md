@@ -1,5 +1,3 @@
-# Player
-
 ## Constructor
 ```js
 new Player(playerData);
