@@ -12,3 +12,4 @@
 * [Team (class)](https://github.com/darkstormgames/mkcentral-api/wiki/Team#Class)
 * [Team (namespace)](https://github.com/darkstormgames/mkcentral-api/wiki/Team#Namespace)
   * [Member (class)](https://github.com/darkstormgames/mkcentral-api/wiki/Team.Member)
+  * [Roster (class)](https://github.com/darkstormgames/mkcentral-api/wiki/Team.Roster)
