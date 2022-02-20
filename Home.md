@@ -8,7 +8,7 @@ MKCentral-API is a simple API wrapper for the registry part of the website [mari
 * Simple usage
 
 ## Installation
-Node.js 16.0.0 or newer is required (I think...)
+Node.js 16.0.0 or newer is required (Lower versions are supported, but not tested)
 ```
 npm install mkcentral-api
 ```
