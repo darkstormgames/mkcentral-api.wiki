@@ -155,8 +155,9 @@ Type: `number`
 
 ## Methods
 
-## Load()
+### Load()
 Returns: `Promise<void>`
 
-## static Get(playerId: number)
-Returns: `Promise<Player>`
+### static Get(playerId: number)
+Returns: <code>Promise<<a href="https://github.com/darkstormgames/mkcentral-api/wiki/Player">Player</a>></code>
+
