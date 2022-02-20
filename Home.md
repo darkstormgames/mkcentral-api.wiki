@@ -3,7 +3,7 @@
 ## About
 MKCentral-API is a simple API wrapper for the registry part of the website [mariokartcentral.com](https://www.mariokartcentral.com/mkc/).
 * Object-oriented
-* Performant
+* Performant (simple HTTPS-requests)
 * Fully asynchronous
 * Simple usage
 
